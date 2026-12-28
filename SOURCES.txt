@@ -1,0 +1,59 @@
+WEST CORK ’98   /   BANTRY   /   VERSION 9
+
+Street map
+Roads, building footprints and shoreline © OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+
+The adapted geographic database in bantry.js and route edits in coast.js is available under the Open Database License (ODbL) v1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+The game download includes these files. Coordinates use local metres east and south of 51.6803° N, 9.454° W. Features have been clipped, simplified and adjusted for play.
+
+Elevation
+Terrain Tiles by Mapzen, served by AWS Open Data. Elevations have been resampled, smoothed and adjusted near streets and shore.
+Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers.
+Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+Global ETOPO1 terrain data from the U.S. National Oceanic and Atmospheric Administration.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+Local references
+Google Maps, Street View and venue photos informed the street and storefront designs. No Google imagery is bundled with the game.
+Bantry heritage walk — https://www.bantry.ie/things-to-do/heritage/
+Bantry historic map — https://www.purecork.ie/media/07-bantry-cork-ireland-historic-map-brochure.pdf
+Julie Ward interview — https://www.kepakfoodservice.com/blog/julies-diner-interview/
+
+Coastal route
+N71 and coastline source © OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/#map=16/51.6776/-9.4705
+Local history and route context https://www.bantry.ie/things-to-do/outdoor/walk-hike/heritage-loop-walks/
+Street-level visual references reviewed in Google Street View on The Quay, outside Bantry House and at Westlodge Hotel. The game contains original models and materials. No Street View imagery is distributed.
+
+This fictional game uses a modern street layout with a 1998 theme. The businesses have no involvement in the story or gameplay. The map is for play only.
+
+Three.js r160 — MIT license in LICENSE.txt
+Anton and Barlow Condensed — Open Font Licenses in Anton-license.txt and Barlow-license.txt
+
+Wolfe Tone monument reference and date, Irish War Memorials, https://irishwarmemorials.ie/wp-content/uploads/2025/02/1552.1.pdf
+The 2000 statue is included by choice in our fictional 1998 setting. The shelter, stalls and their locations are artistic interpretations.
+
+Bantry House & Garden reference https://www.bantryhouse.com/the-garden.html
+The terrace layout, plantings, access and fountain are original game interpretations of the estate during its restoration.
+
+Organico, 2 Glengarriff Road. Original procedural artwork based on the later frontage, not a reconstruction of the 1998 livery. Logo redrawn for the scene.
+https://www.organico.ie/organico-shop
+https://www.organico.ie/organico-bakery
+https://www.discoverireland.ie/cork/organico-cafe-shop-and-bakery
+https://www.openstreetmap.org/node/12962212369
+
+V8 • Outer map is a gameplay approximation. Hand-authored west and south
+terrain, shore, lane alignment, warning positions and metric speed profiles.
+Airfield centre, size and identifiers from AirNav Ireland EIBN 2.2 / 2.12
+https://www.airnav.ie/AIRAC_MAY_2026/2026-05-14-AIRAC/html/eAIP/EI-AD-2.EIBN-en-IE.html
+Right-turn order from Bantry Coastal Regatta 2023
+https://tracker.rowingireland.ie/documents/_Senior%20Regatta%20captains%20pack.pdf
+Rural disc reference https://www.rsa.ie/road-safety/campaigns/rural-speed-limit
+
+V9 • Town shopfronts and station are artistic placeholders on approximate plots.
+https://www.buildingsofireland.ie/buildings-search/building/20834052/vickerys-hotel-new-street-townlots-bantry-cork
+https://www.bantry.ie/things-to-do/indoor/bantry-library/
+https://cinematreasures.org/theaters/31102

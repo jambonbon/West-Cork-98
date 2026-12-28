@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <title>West Cork ’98 • Bantry Bay</title>
+    <meta name="claude:search" content="A 3D driving and walking game set in Bantry, West Cork. Drive a red hatchback, tractor or van around the town, coast road and airfield, race a timed run, knock over trees and stalls, take a night taxi job, play pool and take penalties. Low-poly, colourful, with phone touch controls.">
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="West Cork ’98" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="loading">
+    <div id="game"></div>
+    <div id="hud" hidden>
+      <div id="mission">
+        <small id="label"></small><b id="task"></b>
+        <div id="timing"></div>
+      </div>
+      <div id="posted" hidden></div><div id="tools">
+        <button id="sound" aria-label="Toggle audio"></button><button id="mapbtn" aria-label="Map"></button
+        ><button id="pausebtn" aria-label="Pause">Ⅱ</button>
+      </div>
+      <div id="atlas" hidden>
+        <header>
+          <div>
+            <small>WEST CORK &nbsp; / &nbsp; 2000</small><strong>Bantry <i>Beanntraí</i></strong>
+          </div>
+          <div>
+            <button id="minus" aria-label="Zoom out">−</button
+            ><button id="plus" aria-label="Zoom in">+</button><button id="locate">Follow</button
+            ><button id="town">Town</button><button id="coastMap">Coast</button><button id="shut" aria-label="Close map">×</button>
+          </div>
+        </header>
+        <div id="paper">
+          <canvas id="chart"></canvas>
+          <div id="compass">▲<br />N</div>
+          <div id="credit">© OpenStreetMap contributors · ODbL</div>
+        </div>
+        <div id="poiCards"></div>
+        <footer>
+          <span id="how">Select a place to mark it on the map.</span
+          ><button id="miniToggle">Minimap on</button>
+        </footer>
+      </div>
+      <div id="near" hidden></div>
+      <div id="heat" hidden></div>
+      <div id="pin" hidden></div>
+      <div id="nav">
+        <canvas width="380" height="380" id="radar"></canvas>
+        <div id="place"></div>
+      </div>
+      <div id="speed">
+        <svg viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="52" stroke="#fff4" />
+          <circle cx="60" cy="60" r="52" id="rpm" stroke="currentColor" /></svg
+        ><strong id="mph">0</strong><small>KM/H</small><b id="model"></b>
+      </div>
+      <div id="hint"></div>
+      <div id="toast" hidden></div>
+      <div id="touch">
+        <div class="steer"><button id="tRadio" data-k="KeyB">Radio</button><button id="tBeam" data-k="KeyG" hidden>Beams</button><button data-k="KeyA" aria-label="Left">◀</button><button data-k="KeyD" aria-label="Right">▶</button></div>
+        <div class="acts">
+          <button id="tHorn" data-k="KeyH">Horn</button><button data-k="KeyV">View</button
+          ><button id="tAct" data-k="KeyF">Enter</button><button id="tSlide" data-k="Space">Hand brake</button
+          ><button data-k="KeyS" aria-label="Brake or reverse">▼</button
+          ><button data-k="KeyW" aria-label="Go">▲</button>
+        </div>
+      </div>
+    </div>
+    <div id="title">
+      <div class="content">
+        <div class="eyebrow"><i></i>BANTRY BAY &nbsp; / &nbsp; IRELAND</div>
+        <h1>WEST<br />CORK <em>’98</em></h1>
+        <div id="loading"><span id="loadText">Loading Bantry</span><i><b id="loadBar"></b></i></div>
+        <div class="menu" inert>
+          <button class="main" id="estateStart">Bantry House <span>Garden walk</span></button>
+          <button id="island93">Whiddy Island</button>
+          <button id="orders">Last Orders</button>
+          <button id="after">After Hours</button>
+          <button id="night9">Night Sprint</button>
+          <button id="town9">Julie’s Diner</button>
+          <button id="outerStart">Airfield Drive</button>
+          <button id="coastStart">Coast Drive</button>
+          <button id="squareStart">Wolfe Tone Square</button>
+          <button id="free">New Street</button><button id="run">Bay Run</button>
+          <button id="guide">Controls</button>
+        </div>
+      </div>
+      <div class="bottom">
+        <span id="foot">BANTRY &nbsp; / &nbsp; WHIDDY ISLAND &nbsp; • &nbsp; 10</span
+        ><button id="full" aria-label="Fullscreen"></button>
+      </div>
+    </div>
+    <div id="lost" hidden>
+      <p>Your device paused the graphics.</p>
+      <button class="main" id="reload">Reload the game</button>
+    </div>
+    <dialog id="panel">
+      <div id="sheet"></div>
+      <div class="row stay">
+        <button id="back" class="main">Resume</button><button id="reset">Reset</button
+        ><button id="home">Main menu</button>
+      </div>
+    </dialog>
+    <script src="boot.js"></script>
+  </body>
+</html>

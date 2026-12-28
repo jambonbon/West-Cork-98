@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>Whiddy Island • West Cork ’98</title>
+<style>
+@font-face{font-family:Anton;src:url(anton.ttf)}@font-face{font-family:Barlow;src:url(barlow.ttf)}
+*{box-sizing:border-box;touch-action:none;user-select:none}body{margin:0;overflow:hidden;background:#183635;color:#fff4d8;font:clamp(14px,1.8vw,19px) Barlow,Arial,sans-serif}
+canvas,header,footer,#say,#cross,#pad{position:fixed}canvas{inset:0}header,footer{left:env(safe-area-inset-left,0px);right:env(safe-area-inset-right,0px);display:flex;align-items:center;padding:2.4vmin 3vw;gap:10px;pointer-events:none}
+header{top:0;padding-top:max(2.4vmin,env(safe-area-inset-top,0px));background:linear-gradient(#051f28b5,transparent)}footer{bottom:0;padding-bottom:max(2.4vmin,env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,#051d24cf);align-items:end}
+button,a{pointer-events:auto;background:#102e31ec;color:inherit;padding:.68em .96em;border:none;border-radius:6px;cursor:pointer;text-decoration:none;font:inherit}button:hover,a:hover{background:#27534c}
+#primary{background:#ffcb6e;color:#132b29;font-weight:bold}#primary:hover{background:#ffe9af}#brand{margin-right:auto;line-height:1.15;font:clamp(18px,3vw,34px) Anton;letter-spacing:.5px;text-shadow:0 2px 6px #0007}small{display:block;color:#ffda8b;font: bold 11px Barlow;letter-spacing:2px}
+#instr{margin-right:auto;max-width:48vw;text-shadow:0 1px 5px black}#say{bottom:17%;left:50%;transform:translateX(-50%);background:#102826eb;padding:10px 17px;border-radius:5px;text-align:center;max-width:90vw;width:max-content;pointer-events:none}
+#score{background:#113234e8;padding:10px 15px;border-bottom:3px solid #ffc264;white-space:nowrap}#cross{border:2px solid white;box-shadow:0 0 2px black;border-radius:100%;width:26px;height:26px;transform:translate(-50%,-50%);pointer-events:none}#cross:after{content:'';position:absolute;inset:8px;background:#ffb551;border-radius:50%}#pad{bottom:19%;left:3vw}#pad button{padding:10px} [hidden]{display:none!important}
+@media(max-width:640px){footer{flex-wrap:wrap;justify-content:center}#instr{max-width:100%;width:100%;text-align:center}#say{bottom:24%}#pad{bottom:34%}header{gap:4px}small{font-size:9px;letter-spacing:1px}#score{padding:6px}button,a{padding:.6em}}
+</style>
+<canvas id="view"></canvas><header><div id="brand"><small>WEST CORK ’98　 /　 9.3</small>Whiddy Island Roves FC</div><div id="score">PADDY · 70</div><a id="back" href="index.html">← Bantry</a></header>
+<div id="say">“Leave that there. That’s the management.”</div><div id="cross" hidden></div>
+<div id="pad" hidden><button data-key="a">◀</button> <button data-key="w">▲</button> <button data-key="s">▼</button> <button data-key="d">▶</button></div>
+<footer><span id="instr"></span><button id="walk">Explore</button><button id="bench">Dugout</button><button id="primary">Take penalties</button></footer>
+<script src="three.min.js"></script><script src="soft.js"></script><script src="daylight.js"></script><script src="whiddy.js"></script></html>
